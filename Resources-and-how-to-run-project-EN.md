@@ -1,4 +1,4 @@
-For Wiki in (EN)
+[For Wiki in (pt-BR)](https://github.com/J-Costa/fire/wiki/Recursos-e-como-rodar-o-projeto-pt%E2%80%90BR)
 
 ---
 
