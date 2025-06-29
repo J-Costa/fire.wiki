@@ -1,14 +1,17 @@
-For Wiki in (EN)
+[For Wiki in (EN)](https://github.com/J-Costa/fire/wiki/Resources-and-how-to-run-project-EN)
 
 ---
 
 ### Stack e recursos utilizados no porjeto:
+- Ruby: 3.4.3
+- Rails: 8.0.2
+- Javascript: [Alpine.js](https://alpinejs.dev/)
+- CSS: [Tailwind CSS v3](https://v3.tailwindcss.com/docs/installation)
 - Banco de dados: PostgreSQL 16.9 via container local e devcontainers, em Prod, no Heroku, 16.6 via add-on essential-0
 - Hospedagem: Heroku basic Dynos e add-on de PostgreSQL, via bônus de [Github Student](https://education.github.com/pack?sort=newest&tag=Cloud)
 - Domínio: Locaweb, aquisição por 1 ano do URL `kryptontreinamentos.com.br`.
 - Nuvem: AWS S3 para armazenamento dos blobs do active storage em Prod.
 - Envio de e-mails: [Mailjet](https://www.mailjet.com/pricing/) free tier
-- Autenticação: gem Devise
 
 ### Configurando e rodando o projeto com devcontainer
 #### Preparação e ferramentas necessárias
