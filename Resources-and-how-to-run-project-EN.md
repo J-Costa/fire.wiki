@@ -10,7 +10,7 @@
 - CSS: [Tailwind CSS v3](https://v3.tailwindcss.com/docs/installation)
 - HTML Components: [HyperUi](https://www.hyperui.dev/)
 - Database: PostgreSQL 16.9 via container and devcontainers, in Prod, on Heroku, 16.6 via add-on essential-0
-- Hosting: Heroku basic Dynos and add-on de PostgreSQL, via [Github Student](https://education.github.com/pack?sort=newest&tag=Cloud) bonus
+- Hosting: Heroku basic Dynos and PostgreSQL add-on, via [Github Student](https://education.github.com/pack?sort=newest&tag=Cloud) bonus
 - Domain: [Locaweb](https://www.locaweb.com.br/registro-de-dominio-web/), URL `kryptontreinamentos.com.br` acquired for 1 year.
 - Cloud: [AWS S3](https://aws.amazon.com/pt/s3/?did=ft_card&trk=ft_card) to store blobs from active storage in Prod.
 - E-mail service: [Mailjet](https://www.mailjet.com/pricing/) free tier
