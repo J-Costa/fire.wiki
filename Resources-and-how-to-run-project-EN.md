@@ -2,7 +2,7 @@
 
 ---
 
-### Stack e resources:
+### Stack and resources:
 - Ruby: 3.4.3
 - Rails: 8.0.2
 - Authentication: [Devise](https://github.com/heartcombo/devise) gem
@@ -22,7 +22,7 @@
 - [Install Vs Code](https://code.visualstudio.com/download)
 - For both follow steps for your SO
 #### Using devcontainer
-- After cloning the project and opening it with Vs Code, you should be prompted to with [devcontainer](https://containers.dev/).
+- After cloning the project and opening it with Vs Code, you should be prompted to open with [devcontainer](https://containers.dev/).
 - After opening with devcontainer, clicking on "Reopen in Container", wait for the build and load
 - To run, use the commando `bin/dev` on your terminal
 - You can access the app on: `http://localhost:3000`
