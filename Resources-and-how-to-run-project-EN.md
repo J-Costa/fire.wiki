@@ -6,7 +6,7 @@
 - Ruby: 3.4.3
 - Rails: 8.0.2
 - Authentication: [Devise](https://github.com/heartcombo/devise) gem
-- Javascript: [Alpine.js](https://alpinejs.dev/)
+- Javascript: Was [~Alpine.js~](https://alpinejs.dev/), but updated to [Stimulus](https://stimulus.hotwired.dev/)
 - CSS: [Tailwind CSS v3](https://v3.tailwindcss.com/docs/installation)
 - HTML Components: [HyperUi](https://www.hyperui.dev/)
 - Database: PostgreSQL 16.9 via container and devcontainers, in Prod, on Heroku, 16.6 via add-on essential-0
